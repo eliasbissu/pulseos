@@ -6,7 +6,9 @@ La aplicación no pretende ser un CRM o ERP tradicional. Integra información co
 
 ## Aplicación desplegada
 
-La dirección definitiva de Vercel se agregará aquí después de realizar el despliegue.
+La versión interactiva de PulseOS está disponible en:
+
+**[https://pulseos-rose.vercel.app/](https://pulseos-rose.vercel.app/)**
 
 ## Funcionalidades
 
